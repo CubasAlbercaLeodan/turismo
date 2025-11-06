@@ -1,0 +1,200 @@
+*{
+    font-family: Arial, Helvetica, sans-serif
+}
+
+body{
+    background: #161815;
+}
+
+.section-padding {
+    padding: 70px 0;
+}
+
+.carousel-item{
+    height: 80vh;
+    min-height: 300px;
+}
+
+.carousel-caption { 
+    bottom: 200px;
+    z-index: 2;
+}
+
+.carousel-caption h5{
+    font-size: 45px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-top: 25px;
+}
+
+.carousel-caption p{
+    width: 60%;
+    margin:auto;
+    font-size: 18px;
+    line-height: 1.9;
+}
+
+.carousel-inner::before{
+    content: '';
+    position: absolute;
+    width: 100%;
+    top: 0;
+    left: 0;
+    background: rgb(0, 30 , 82, 0.327);
+    z-index: 1;
+}
+
+.navbar-nav a {
+    font-size: 15px;
+    text-transform: uppercase;
+    font-weight: 500;    
+}
+
+.navbar-dark .navbar-brand {
+    color: #fff;
+    font-size: 25px;
+    text-transform: uppercase;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.navbar-brand-light .navbar-brand:focus, .navbar-brand:hover{
+    color: #000;
+}
+
+.w-100{
+    height: 100vh;
+}
+
+.navbar-toggler {
+    padding: 1px 5px;
+    font-size: 18px;
+    line-height: 0.3;
+}
+
+.services .card-body i{
+    font-size: 50px;
+}
+
+.team .card-body i{
+    font-size: 20px;
+}
+.btn-whatsapp {
+        position: fixed;
+        width: 60px;
+        height: 60px;
+        bottom: 20px;
+        right: 20px;
+        background-color: #25D366;
+        color: white;
+        border-radius: 50%;
+        text-align: center;
+        font-size: 30px;
+        box-shadow: 2px 2px 10px rgba(0,0,0,0.3);
+        z-index: 1000;
+        transition: all 0.3s ease-in-out;
+}
+
+    .btn-whatsapp img {
+         width: 35px;
+         margin-top: 5px;
+         filter: invert(1); /* si el icono es oscuro */
+}
+
+.btn-whatsapp:hover {
+  transform: scale(1.1);
+  background-color: #20ba5a;
+}
+
+.imagen-hover {
+  background-image: url("img/huamantanga3.jpg"); /* Imagen inicial */
+ 
+  width: 100%;                           /* Ocupa todo el ancho del contenedor */
+  height: 240px;                         /* Altura fija de la imagen */
+ 
+  background-size: cover;                /* Ajusta la imagen para cubrir todo el espacio */
+  background-position: center;           /* Centra la imagen dentro del contenedor */
+  transition: all 0.3s ease;             /* Suaviza el cambio de imagen o animación */
+  cursor: pointer;                       /* Cambia el cursor a una mano (interactivo) */
+}
+ 
+/*
+ Cuando el usuario pasa el mouse por encima de la imagen,
+ se cambia automáticamente la imagen de fondo.
+*/
+.imagen-hover:hover {
+  background-image: url("img/ave\ 1.jpg");  /* Imagen que aparece al hacer hover */
+}
+
+.nav-link {
+  position: relative;
+  text-decoration: none;
+  color: #0d6efd !important;
+  font-weight: 500;
+  transition: all 0.3s ease;
+   
+}
+
+.navbar-dark .nav-link:hover {
+    background-color: #d2ff07 !important;
+    color: #000 !important;
+    border-radius: 5px;
+    padding: 5px 10px;
+}
+ 
+/* Efecto al pasar el mouse */
+.nav-link :hover {
+  color: #00ff0d; /* cambia color del texto */
+  transform: scale(1.1); /* agranda ligeramente */
+}
+ 
+.nav-link::after {
+  content: "";                 /* Crea un pseudoelemento vacío visible en pantalla */
+  position: absolute;          /* Lo posiciona de forma absoluta respecto al enlace */
+  left: 0;                     /* Alinea el pseudoelemento al borde izquierdo del enlace */
+  bottom: -1px;                /* Coloca la línea justo debajo del texto (5px hacia abajo) */
+  width: 0%;                   /* Inicia con ancho 0 (la línea no se ve al principio) */
+  height: 2px;                 /* Grosor de la línea inferior */
+  background-color: #c84b0c;   /* cambiar el color */
+  transition: width 0.3s ease; /* Anima la expansión del ancho en 0.3 segundos */
+}
+.nav-link:hover::after {
+  width: 100%;                 /* La línea se extiende a lo largo de todo el texto */
+}
+
+@media(max-width: 767px) {
+    .navbar-nav{
+        text-align: center;
+    }
+    .carousel-item{
+        height: 70vh;
+    }
+    .w-100{
+        height: 70vh;    
+    }
+    .carousel-caption{
+        bottom:125px;
+    }
+    .carousel-caption h5{
+        font-size: 17px;
+    }
+    .carousel-caption a{
+        padding: 10px 15px;
+        font-size: 15px;
+    }
+    .carousel-caption p{
+        width: 100;
+        line-height: 1.5;
+        font-size: 12px;
+    }
+    .about-text{
+       padding-top: 50px; 
+    }
+    .card{
+        margin-bottom: 30px;
+    }
+    .section-padding{
+        padding: 50px 0;
+    }
+}
+
